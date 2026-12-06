@@ -50,7 +50,7 @@
     </div>
 
     <div class="hero-img">
-        <img src="img/cv.png" alt="Daniel">
+        <img src="img/cv.jpeg" alt="Daniel">
     </div>
 
 </section>

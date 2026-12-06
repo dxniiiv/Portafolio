@@ -88,6 +88,8 @@ const translations = {
         cert5: "Técnicas de Expresión Oral y Escrita",
         cert6: "Networking Challenge 2026 — 1er Lugar",
         cert7: "Robótica FLISOL 2026 — 3er Lugar",
+        cert8: "Taller de Ciberseguridad — Seguridad Informática",
+        cert9: "Rally Latinoamericano de Innovación 2026 — 3er lugar",
     },
 
     en: {
@@ -173,6 +175,8 @@ const translations = {
         cert5: "Oral and Written Expression Techniques",
         cert6: "Networking Challenge 2026 — 1st Place",
         cert7: "Robotics FLISOL 2026 — 3rd Place",
+        cert8: "Cybersecurity Workshop — Information Security",
+        cert9: "2026 Latin American Innovation Rally — 3rd Place",
     }
 };
 

@@ -89,6 +89,31 @@
             </div>
         </div>
 
+
+<!-- TALLER DE CIBERSEGURIDAD -->
+<div class="cert-card" data-category="diploma">
+    <div class="cert-img">
+        <img src="certificados/certificado_ciberseguridad.png" alt="Diploma de aprobación del Taller de Ciberseguridad">
+    </div>
+    <div class="cert-info">
+        <h4 data-lang="cert8">Taller de Ciberseguridad — Seguridad Informática</h4>
+        <span class="cert-tag diploma" data-lang="diploma">Diploma</span>
+    </div>
+</div>
+
+
+<!-- RALLY LATINOAMERICANO DE INNOVACIÓN -->
+<div class="cert-card" data-category="diploma">
+    <div class="cert-img">
+        <img src="certificados/certificado_rally.png" alt="Tercer lugar en el Rally Latinoamericano de Innovación 2026">
+    </div>
+    <div class="cert-info">
+        <h4 data-lang="cert9">Rally Latinoamericano de Innovación 2026 — 3er lugar</h4>
+        <span class="cert-tag diploma" data-lang="diploma">Diploma</span>
+    </div>
+</div>
+
+
     </div>
 
     <!-- MODAL -->
